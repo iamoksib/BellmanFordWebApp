@@ -1,0 +1,27 @@
+@{
+    ViewData["Title"] = "Результаты алгоритма";
+}
+
+<h2>Результаты алгоритма Беллмана-Форда</h2>
+
+<table class="table table-bordered">
+    <tr>
+        <th>Вершина</th>
+        <th>Расстояние</th>
+    </tr>
+    @foreach (var kv in (Dictionary<string, double>)ViewBag.Distances)
+    {
+        <tr>
+            <td>@kv.Key</td>
+            <td>@(double.IsInfinity(kv.Value) ? "∞" : kv.Value)</td>
+        </tr>
+    }
+</table>
+
+<h4>Кратчайший путь:</h4>
+<p>@string.Join(" → ", (List<string>)ViewBag.Path)</p>
+
+<a href="/Graph/Index" class="btn btn-dark">Назад</a>
+<canvas id="graphCanvas" width="700" height="500" style="border:1px solid black;"></canvas>
+<div id="resultBox" style="margin-top:20px; font-family:monospace; color:black;"></div>
+<script src="~/js/graph.js"></script>

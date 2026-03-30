@@ -1,0 +1,88 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #ffffff;
+    color: #333;
+    padding: 20px;
+}
+
+h2, h3, h4 {
+    margin-bottom: 10px;
+    color: #222;
+}
+
+.controls {
+    margin-bottom: 15px;
+}
+
+.input-field {
+    padding: 6px 10px;
+    margin: 3px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+    width: 150px;
+}
+
+.input-field.small {
+    width: 80px;
+}
+
+.btn {
+    padding: 6px 15px;
+    margin: 3px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+    background-color: #eee;
+    color: #333;
+    transition: all 0.2s ease-in-out;
+}
+
+.btn:hover {
+    background-color: #ddd;
+}
+
+.btn.primary {
+    background-color: #007bff;
+    color: white;
+}
+
+.btn.primary:hover {
+    background-color: #0056b3;
+}
+
+.result-box {
+    margin-top: 10px;
+    font-family: monospace;
+    font-size: 16px;
+    color: #222;
+    background: #f0f0f0;
+    padding: 8px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    max-width: 700px;
+}
+
+.edges-list {
+    font-family: monospace;
+    background: #f9f9f9;
+    padding: 8px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    max-width: 700px;
+    list-style-type: none;
+}
+
+.edges-list li {
+    padding: 2px 0;
+}
+
+/* Canvas текст и линии */
+canvas {
+    display: block;
+    margin-top: 15px;
+    background: #fff;
+}
+
+/* Увеличим читаемость текста на вершинах и весов */

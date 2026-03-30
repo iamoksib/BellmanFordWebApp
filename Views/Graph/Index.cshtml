@@ -1,0 +1,40 @@
+@{
+    ViewData["Title"] = "Bellman-Ford Web";
+}
+<link rel="stylesheet" asp-href-include="~/css/graph.css" />
+
+<h2>Bellman-Ford Web</h2>
+
+<div class="controls">
+    <label>Вершины (через запятую):</label><br>
+    <input type="text" id="verticesInput" value="1,2,3,4" class="input-field">
+</div>
+
+<h3>Добавление рёбер</h3>
+<div class="controls">
+    <input type="text" id="edgeStart" placeholder="Начальная вершина" class="input-field small">
+    <input type="number" id="edgeWeight" placeholder="Вес" class="input-field small">
+    <input type="text" id="edgeEnd" placeholder="Конечная вершина" class="input-field small">
+    <button id="addEdge" class="btn">Добавить ребро</button>
+</div>
+
+<div class="controls">
+    <button id="runGraph" class="btn primary">Запустить</button>
+    <button id="resetGraph" class="btn secondary">Сбросить граф</button>
+</div>
+
+<h3>Найти кратчайший путь</h3>
+<div class="controls">
+    <input type="text" id="startVertexInput" placeholder="Стартовая вершина" class="input-field small">
+    <input type="text" id="endVertexInput" placeholder="Конечная вершина" class="input-field small">
+    <button id="findPath" class="btn primary">Найти путь</button>
+</div>
+
+<canvas id="graphCanvas" width="700" height="500" style="border:1px solid #ccc; margin-top:10px; background:#f9f9f9;"></canvas>
+<div id="resultBox" class="result-box"></div>
+
+<h4>Список рёбер:</h4>
+<ul id="edgesList" class="edges-list"></ul>
+
+<link rel="stylesheet" href="~/css/graph.css">
+<script src="~/js/graph.js"></script>
