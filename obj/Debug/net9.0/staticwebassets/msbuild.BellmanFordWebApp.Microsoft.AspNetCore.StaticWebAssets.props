@@ -84,8 +84,8 @@
       <RelatedAsset></RelatedAsset>
       <AssetTraitName></AssetTraitName>
       <AssetTraitValue></AssetTraitValue>
-      <Fingerprint>qqaityki3j</Fingerprint>
-      <Integrity>HjQFWDWDk/7fQ1FjdKrKgT7BNiMrs4Vlv9zNBksRPUY=</Integrity>
+      <Fingerprint>7wuleulkz1</Fingerprint>
+      <Integrity>p+XF11xUUBU7F7JUKM3RlpWyMLwZLSmF6O4R9hWe+jU=</Integrity>
       <CopyToOutputDirectory>Never</CopyToOutputDirectory>
       <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
       <OriginalItemSpec>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\js\Graph.js'))</OriginalItemSpec>

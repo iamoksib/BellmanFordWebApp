@@ -1,27 +1,196 @@
+@using BellmanFordWebApp.Models
 @{
     ViewData["Title"] = "Результаты алгоритма";
 }
 
-<h2>Результаты алгоритма Беллмана-Форда</h2>
+<h2>Результаты алгоритма Беллмана</h2>
 
 <table class="table table-bordered">
-    <tr>
-        <th>Вершина</th>
-        <th>Расстояние</th>
-    </tr>
-    @foreach (var kv in (Dictionary<string, double>)ViewBag.Distances)
-    {
+    <thead>
         <tr>
-            <td>@kv.Key</td>
-            <td>@(double.IsInfinity(kv.Value) ? "∞" : kv.Value)</td>
+            <th>Вершина</th>
+            <th>Расстояние</th>
+            <th>Предшественник</th>
+            <th>Путь</th>
         </tr>
-    }
+    </thead>
+    <tbody>
+        @if (Model != null)
+        {
+            @foreach (var item in Model)
+            {
+                <tr>
+                    <td>@item.Vertex</td>
+                    <td>@(item.Distance == -1 ? "∞" : item.Distance.ToString())</td>
+                    <td>@(item.Predecessor ?? "-")</td>
+                    <td>@item.Path</td>
+                </tr>
+            }
+        }
+    </tbody>
 </table>
 
-<h4>Кратчайший путь:</h4>
-<p>@string.Join(" → ", (List<string>)ViewBag.Path)</p>
+<h4>Список рёбер:</h4>
+<ul>
+    @if (ViewBag.EdgesJson != null)
+    {
+        var edges = System.Text.Json.JsonSerializer.Deserialize<List<Edge>>(ViewBag.EdgesJson);
+        @foreach (var edge in edges)
+        {
+            <li>@edge.Source → @edge.Destination : @edge.Weight</li>
+        }
+    }
+</ul>
 
-<a href="/Graph/Index" class="btn btn-dark">Назад</a>
-<canvas id="graphCanvas" width="700" height="500" style="border:1px solid black;"></canvas>
-<div id="resultBox" style="margin-top:20px; font-family:monospace; color:black;"></div>
-<script src="~/js/graph.js"></script>
+<h4>Визуализация графа:</h4>
+<canvas id="graphCanvas" width="700" height="500" style="border:1px solid black; background:#f9f9f9;"></canvas>
+<div id="resultBox" style="margin-top:20px; font-family:monospace;"></div>
+
+<a href="/Graph" class="btn btn-dark" style="margin-top:20px; display:inline-block;">← Назад</a>
+
+<script>
+// 🔹 Данные из сервера
+const vertices = @Html.Raw(ViewBag.VerticesJson ?? "[]");
+const paths = @Html.Raw(ViewBag.PathsJson ?? "[]");
+const edgesData = @Html.Raw(ViewBag.EdgesJson ?? "[]");
+const startVertex = "@ViewBag.StartVertex";
+
+const canvas = document.getElementById('graphCanvas');
+const ctx = canvas.getContext('2d');
+const radius = 25;
+const width = canvas.width;
+const height = canvas.height;
+const positions = {};
+
+// Генерация позиций по кругу
+function generatePositions() {
+    if (!vertices || vertices.length === 0) return;
+    vertices.forEach(function(v, i) {
+        const angle = (2 * Math.PI * i) / vertices.length - Math.PI/2;
+        const x = width/2 + Math.cos(angle) * (Math.min(width, height)/2 - 70);
+        const y = height/2 + Math.sin(angle) * (Math.min(width, height)/2 - 70);
+        positions[v] = { x, y };
+    });
+}
+
+generatePositions();
+
+// 🔹 Находим путь для выделения
+let targetPath = [];
+let pathEdges = [];
+let pathDistance = null;
+
+if (paths && paths.length > 0) {
+    for (var i = 0; i < paths.length; i++) {
+        var p = paths[i];
+        // ✅ ИСПРАВЛЕНО: p.path — это строка "1 → 4", разбиваем на массив
+        if (p.path && typeof p.path === 'string' && p.path.indexOf(' → ') !== -1 && p.vertex !== startVertex) {
+            targetPath = p.path.split(' → ');
+            pathDistance = p.distance;
+            
+            // Формируем список рёбер пути
+            for (var j = 0; j < targetPath.length - 1; j++) {
+                pathEdges.push({ 
+                    source: targetPath[j].trim(), 
+                    destination: targetPath[j+1].trim() 
+                });
+            }
+            break;
+        }
+    }
+}
+
+function drawGraph() {
+    ctx.clearRect(0, 0, width, height);
+    
+    // 🔹 Рёбра
+    if (edgesData && edgesData.length > 0) {
+        for (var i = 0; i < edgesData.length; i++) {
+            var e = edgesData[i];
+            var from = positions[e.source];
+            var to = positions[e.destination];
+            if (!from || !to) continue;
+
+            var isPathEdge = false;
+            for (var j = 0; j < pathEdges.length; j++) {
+                var pe = pathEdges[j];
+                if ((pe.source === e.source && pe.destination === e.destination) ||
+                    (pe.source === e.destination && pe.destination === e.source)) {
+                    isPathEdge = true;
+                    break;
+                }
+            }
+
+            ctx.beginPath();
+            if (isPathEdge) {
+                // ⚫ Ребро пути: чёрный пунктир
+                ctx.setLineDash([6, 4]);
+                ctx.strokeStyle = "black";
+                ctx.lineWidth = 3;
+            } else {
+                // Обычное ребро: чёрное сплошное
+                ctx.setLineDash([]);
+                ctx.strokeStyle = "black";
+                ctx.lineWidth = 2;
+            }
+            ctx.moveTo(from.x, from.y);
+            ctx.lineTo(to.x, to.y);
+            ctx.stroke();
+        }
+    }
+
+    // 🔹 Вершины
+    if (vertices && vertices.length > 0) {
+        for (var i = 0; i < vertices.length; i++) {
+            var v = vertices[i];
+            var pos = positions[v];
+            if (!pos) continue;
+
+            var isInPath = false;
+            for (var j = 0; j < targetPath.length; j++) {
+                if (targetPath[j].trim() === v) {
+                    isInPath = true;
+                    break;
+                }
+            }
+
+            ctx.beginPath();
+            ctx.arc(pos.x, pos.y, radius, 0, 2 * Math.PI);
+            
+            // Белая заливка для всех
+            ctx.fillStyle = "white";
+            ctx.fill();
+
+            if (isInPath) {
+                // ⚫ Вершина в пути: чёрный пунктир
+                ctx.setLineDash([5, 3]);
+                ctx.strokeStyle = "black";
+                ctx.lineWidth = 3;
+            } else {
+                // Обычная вершина: чёрная сплошная
+                ctx.setLineDash([]);
+                ctx.strokeStyle = "black";
+                ctx.lineWidth = 2;
+            }
+            ctx.stroke();
+            ctx.setLineDash([]); // Сброс пунктира
+
+            // Подпись
+            ctx.fillStyle = "black";
+            ctx.font = "bold 15px Arial";
+            ctx.textAlign = "center";
+            ctx.textBaseline = "middle";
+            ctx.fillText(v, pos.x, pos.y);
+        }
+    }
+
+    // 🔹 Показываем информацию о пути
+    if (targetPath.length > 0) {
+        document.getElementById('resultBox').innerHTML = 
+            '<b>Выделен путь:</b> ' + targetPath.join(' → ') + '<br>' +
+            '<b>Расстояние:</b> ' + (pathDistance !== null ? pathDistance : 'N/A');
+    }
+}
+
+drawGraph();
+</script>

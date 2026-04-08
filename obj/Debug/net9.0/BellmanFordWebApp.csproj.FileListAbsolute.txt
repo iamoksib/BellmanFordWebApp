@@ -14,11 +14,14 @@ C:\Users\belov\Desktop\BellmanFordWebApp\obj\Debug\net9.0\BellmanFordWebApp.cspr
 C:\Users\belov\Desktop\BellmanFordWebApp\obj\Debug\net9.0\BellmanFordWebApp.MvcApplicationPartsAssemblyInfo.cache
 C:\Users\belov\Desktop\BellmanFordWebApp\obj\Debug\net9.0\BellmanFordWebApp.RazorAssemblyInfo.cache
 C:\Users\belov\Desktop\BellmanFordWebApp\obj\Debug\net9.0\BellmanFordWebApp.RazorAssemblyInfo.cs
+C:\Users\belov\Desktop\BellmanFordWebApp\obj\Debug\net9.0\BellmanFordWebApp.sourcelink.json
 C:\Users\belov\Desktop\BellmanFordWebApp\obj\Debug\net9.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
 C:\Users\belov\Desktop\BellmanFordWebApp\obj\Debug\net9.0\scopedcss\bundle\BellmanFordWebApp.styles.css
 C:\Users\belov\Desktop\BellmanFordWebApp\obj\Debug\net9.0\scopedcss\projectbundle\BellmanFordWebApp.bundle.scp.css
+C:\Users\belov\Desktop\BellmanFordWebApp\obj\Debug\net9.0\compressed\52324lqf7w-q56wmcy0zp.gz
 C:\Users\belov\Desktop\BellmanFordWebApp\obj\Debug\net9.0\compressed\tox5aglizy-b9sayid5wm.gz
 C:\Users\belov\Desktop\BellmanFordWebApp\obj\Debug\net9.0\compressed\vw9f8y5v0e-61n19gt1b8.gz
+C:\Users\belov\Desktop\BellmanFordWebApp\obj\Debug\net9.0\compressed\lzij767fxb-7wuleulkz1.gz
 C:\Users\belov\Desktop\BellmanFordWebApp\obj\Debug\net9.0\compressed\ssadagdl3a-xtxxf3hu2r.gz
 C:\Users\belov\Desktop\BellmanFordWebApp\obj\Debug\net9.0\compressed\near9rrb4h-bqjiyaj88i.gz
 C:\Users\belov\Desktop\BellmanFordWebApp\obj\Debug\net9.0\compressed\rbsxbyrkw4-c2jlpeoesf.gz
@@ -95,5 +98,3 @@ C:\Users\belov\Desktop\BellmanFordWebApp\obj\Debug\net9.0\refint\BellmanFordWebA
 C:\Users\belov\Desktop\BellmanFordWebApp\obj\Debug\net9.0\BellmanFordWebApp.pdb
 C:\Users\belov\Desktop\BellmanFordWebApp\obj\Debug\net9.0\BellmanFordWebApp.genruntimeconfig.cache
 C:\Users\belov\Desktop\BellmanFordWebApp\obj\Debug\net9.0\ref\BellmanFordWebApp.dll
-C:\Users\belov\Desktop\BellmanFordWebApp\obj\Debug\net9.0\compressed\52324lqf7w-q56wmcy0zp.gz
-C:\Users\belov\Desktop\BellmanFordWebApp\obj\Debug\net9.0\compressed\lzij767fxb-qqaityki3j.gz

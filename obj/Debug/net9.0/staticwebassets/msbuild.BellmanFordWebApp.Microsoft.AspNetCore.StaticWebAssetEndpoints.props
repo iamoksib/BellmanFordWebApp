@@ -4,13 +4,13 @@
       <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\BellmanFordWebApp.va76s60jo7.bundle.scp.css'))</AssetFile>
       <Selectors><![CDATA[[]]]></Selectors>
       <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-iWEbHbHkEAKFvJRCVdfFMajKUsXlWM5iAJhIg2ImpFY="}]]]></EndpointProperties>
-      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"1135"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u0022iWEbHbHkEAKFvJRCVdfFMajKUsXlWM5iAJhIg2ImpFY=\u0022"},{"Name":"Last-Modified","Value":"Tue, 04 Nov 2025 18:17:54 GMT"}]]]></ResponseHeaders>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"1135"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u0022iWEbHbHkEAKFvJRCVdfFMajKUsXlWM5iAJhIg2ImpFY=\u0022"},{"Name":"Last-Modified","Value":"Wed, 08 Apr 2026 19:11:59 GMT"}]]]></ResponseHeaders>
     </StaticWebAssetEndpoint>
     <StaticWebAssetEndpoint Include="_content/BellmanFordWebApp/BellmanFordWebApp.va76s60jo7.bundle.scp.css">
       <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\BellmanFordWebApp.va76s60jo7.bundle.scp.css'))</AssetFile>
       <Selectors><![CDATA[[]]]></Selectors>
       <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"va76s60jo7"},{"Name":"integrity","Value":"sha256-iWEbHbHkEAKFvJRCVdfFMajKUsXlWM5iAJhIg2ImpFY="},{"Name":"label","Value":"_content/BellmanFordWebApp/BellmanFordWebApp.bundle.scp.css"}]]]></EndpointProperties>
-      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"1135"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u0022iWEbHbHkEAKFvJRCVdfFMajKUsXlWM5iAJhIg2ImpFY=\u0022"},{"Name":"Last-Modified","Value":"Tue, 04 Nov 2025 18:17:54 GMT"}]]]></ResponseHeaders>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"1135"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u0022iWEbHbHkEAKFvJRCVdfFMajKUsXlWM5iAJhIg2ImpFY=\u0022"},{"Name":"Last-Modified","Value":"Wed, 08 Apr 2026 19:11:59 GMT"}]]]></ResponseHeaders>
     </StaticWebAssetEndpoint>
     <StaticWebAssetEndpoint Include="_content/BellmanFordWebApp/css/Graph.css">
       <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\css\Graph.css'))</AssetFile>
@@ -48,17 +48,17 @@
       <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-Jtxf9L\u002B5ITKRc1gIRl4VbUpGkRNfOBXjYTdhJD4facM="}]]]></EndpointProperties>
       <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=3600, must-revalidate"},{"Name":"Content-Length","Value":"5430"},{"Name":"Content-Type","Value":"image/x-icon"},{"Name":"ETag","Value":"\u0022Jtxf9L\u002B5ITKRc1gIRl4VbUpGkRNfOBXjYTdhJD4facM=\u0022"},{"Name":"Last-Modified","Value":"Tue, 04 Nov 2025 18:01:08 GMT"}]]]></ResponseHeaders>
     </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/BellmanFordWebApp/js/Graph.7wuleulkz1.js">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\js\Graph.js'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"7wuleulkz1"},{"Name":"integrity","Value":"sha256-p\u002BXF11xUUBU7F7JUKM3RlpWyMLwZLSmF6O4R9hWe\u002BjU="},{"Name":"label","Value":"_content/BellmanFordWebApp/js/Graph.js"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"12347"},{"Name":"Content-Type","Value":"text/javascript"},{"Name":"ETag","Value":"\u0022p\u002BXF11xUUBU7F7JUKM3RlpWyMLwZLSmF6O4R9hWe\u002BjU=\u0022"},{"Name":"Last-Modified","Value":"Mon, 06 Apr 2026 12:29:39 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
     <StaticWebAssetEndpoint Include="_content/BellmanFordWebApp/js/Graph.js">
       <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\js\Graph.js'))</AssetFile>
       <Selectors><![CDATA[[]]]></Selectors>
-      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-HjQFWDWDk/7fQ1FjdKrKgT7BNiMrs4Vlv9zNBksRPUY="}]]]></EndpointProperties>
-      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"9543"},{"Name":"Content-Type","Value":"text/javascript"},{"Name":"ETag","Value":"\u0022HjQFWDWDk/7fQ1FjdKrKgT7BNiMrs4Vlv9zNBksRPUY=\u0022"},{"Name":"Last-Modified","Value":"Tue, 04 Nov 2025 19:15:35 GMT"}]]]></ResponseHeaders>
-    </StaticWebAssetEndpoint>
-    <StaticWebAssetEndpoint Include="_content/BellmanFordWebApp/js/Graph.qqaityki3j.js">
-      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\js\Graph.js'))</AssetFile>
-      <Selectors><![CDATA[[]]]></Selectors>
-      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"qqaityki3j"},{"Name":"integrity","Value":"sha256-HjQFWDWDk/7fQ1FjdKrKgT7BNiMrs4Vlv9zNBksRPUY="},{"Name":"label","Value":"_content/BellmanFordWebApp/js/Graph.js"}]]]></EndpointProperties>
-      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"9543"},{"Name":"Content-Type","Value":"text/javascript"},{"Name":"ETag","Value":"\u0022HjQFWDWDk/7fQ1FjdKrKgT7BNiMrs4Vlv9zNBksRPUY=\u0022"},{"Name":"Last-Modified","Value":"Tue, 04 Nov 2025 19:15:35 GMT"}]]]></ResponseHeaders>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-p\u002BXF11xUUBU7F7JUKM3RlpWyMLwZLSmF6O4R9hWe\u002BjU="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"12347"},{"Name":"Content-Type","Value":"text/javascript"},{"Name":"ETag","Value":"\u0022p\u002BXF11xUUBU7F7JUKM3RlpWyMLwZLSmF6O4R9hWe\u002BjU=\u0022"},{"Name":"Last-Modified","Value":"Mon, 06 Apr 2026 12:29:39 GMT"}]]]></ResponseHeaders>
     </StaticWebAssetEndpoint>
     <StaticWebAssetEndpoint Include="_content/BellmanFordWebApp/js/site.js">
       <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\js\site.js'))</AssetFile>

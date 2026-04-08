@@ -1,6 +1,6 @@
 {
   "Version": 1,
-  "Hash": "hg3ar2PG6pvXyPjGoCkYtFrCaYSKsrm7GHXJWBtKsL8=",
+  "Hash": "n13OW2c62fCLRu/reSXDS1ipdMio9F9QKgZkiHOas7o=",
   "Source": "BellmanFordWebApp",
   "BasePath": "_content/BellmanFordWebApp",
   "Mode": "Default",
@@ -689,12 +689,12 @@
       "OriginalItemSpec": "C:\\Users\\belov\\Desktop\\BellmanFordWebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map"
     },
     {
-      "Identity": "C:\\Users\\belov\\Desktop\\BellmanFordWebApp\\obj\\Debug\\net9.0\\compressed\\lzij767fxb-qqaityki3j.gz",
+      "Identity": "C:\\Users\\belov\\Desktop\\BellmanFordWebApp\\obj\\Debug\\net9.0\\compressed\\lzij767fxb-7wuleulkz1.gz",
       "SourceId": "BellmanFordWebApp",
       "SourceType": "Discovered",
       "ContentRoot": "C:\\Users\\belov\\Desktop\\BellmanFordWebApp\\obj\\Debug\\net9.0\\compressed\\",
       "BasePath": "_content/BellmanFordWebApp",
-      "RelativePath": "js/Graph#[.{fingerprint=qqaityki3j}]?.js.gz",
+      "RelativePath": "js/Graph#[.{fingerprint=7wuleulkz1}]?.js.gz",
       "AssetKind": "All",
       "AssetMode": "All",
       "AssetRole": "Alternative",
@@ -703,8 +703,8 @@
       "RelatedAsset": "C:\\Users\\belov\\Desktop\\BellmanFordWebApp\\wwwroot\\js\\Graph.js",
       "AssetTraitName": "Content-Encoding",
       "AssetTraitValue": "gzip",
-      "Fingerprint": "b5gmdfough",
-      "Integrity": "P8QVvJYd62pGYiKBjc5pupPmT2/N7Dv/2ExYkitOSvc=",
+      "Fingerprint": "ouxxzl8iny",
+      "Integrity": "oKDQjd5vcDEo9LEiRCI29L+msWTGZpbxrmIq4corffo=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "C:\\Users\\belov\\Desktop\\BellmanFordWebApp\\wwwroot\\js\\Graph.js"
@@ -1522,8 +1522,8 @@
       "RelatedAsset": "",
       "AssetTraitName": "",
       "AssetTraitValue": "",
-      "Fingerprint": "qqaityki3j",
-      "Integrity": "HjQFWDWDk/7fQ1FjdKrKgT7BNiMrs4Vlv9zNBksRPUY=",
+      "Fingerprint": "7wuleulkz1",
+      "Integrity": "p+XF11xUUBU7F7JUKM3RlpWyMLwZLSmF6O4R9hWe+jU=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "wwwroot\\js\\Graph.js"
@@ -2836,7 +2836,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Tue, 04 Nov 2025 18:17:54 GMT"
+          "Value": "Wed, 08 Apr 2026 19:11:59 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -2889,7 +2889,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Tue, 04 Nov 2025 18:17:54 GMT"
+          "Value": "Wed, 08 Apr 2026 19:11:59 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -2926,7 +2926,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Tue, 04 Nov 2025 18:17:54 GMT"
+          "Value": "Wed, 08 Apr 2026 19:11:59 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -2973,7 +2973,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Tue, 04 Nov 2025 18:17:54 GMT"
+          "Value": "Wed, 08 Apr 2026 19:11:59 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -3026,7 +3026,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Tue, 04 Nov 2025 18:17:54 GMT"
+          "Value": "Wed, 08 Apr 2026 19:11:59 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -3063,7 +3063,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Tue, 04 Nov 2025 18:17:54 GMT"
+          "Value": "Wed, 08 Apr 2026 19:11:59 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -3110,7 +3110,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Tue, 04 Nov 2025 18:17:54 GMT"
+          "Value": "Wed, 08 Apr 2026 19:11:59 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -3171,7 +3171,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Tue, 04 Nov 2025 18:17:54 GMT"
+          "Value": "Wed, 08 Apr 2026 19:11:59 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -3216,7 +3216,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Tue, 04 Nov 2025 18:17:54 GMT"
+          "Value": "Wed, 08 Apr 2026 19:11:59 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -3271,7 +3271,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Tue, 04 Nov 2025 18:17:54 GMT"
+          "Value": "Wed, 08 Apr 2026 19:11:59 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -3332,7 +3332,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Tue, 04 Nov 2025 18:17:54 GMT"
+          "Value": "Wed, 08 Apr 2026 19:11:59 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -3377,7 +3377,7 @@
         },
         {
           "Name": "Last-Modified",
-          "Value": "Tue, 04 Nov 2025 18:17:54 GMT"
+          "Value": "Wed, 08 Apr 2026 19:11:59 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -4302,13 +4302,13 @@
       ]
     },
     {
-      "Route": "js/Graph.js",
-      "AssetFile": "C:\\Users\\belov\\Desktop\\BellmanFordWebApp\\obj\\Debug\\net9.0\\compressed\\lzij767fxb-qqaityki3j.gz",
+      "Route": "js/Graph.7wuleulkz1.js",
+      "AssetFile": "C:\\Users\\belov\\Desktop\\BellmanFordWebApp\\obj\\Debug\\net9.0\\compressed\\lzij767fxb-7wuleulkz1.gz",
       "Selectors": [
         {
           "Name": "Content-Encoding",
           "Value": "gzip",
-          "Quality": "0.000353731871"
+          "Quality": "0.000259268862"
         }
       ],
       "ResponseHeaders": [
@@ -4318,19 +4318,19 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "2826"
+          "Value": "3856"
         },
         {
           "Name": "ETag",
-          "Value": "\"P8QVvJYd62pGYiKBjc5pupPmT2/N7Dv/2ExYkitOSvc=\""
+          "Value": "\"oKDQjd5vcDEo9LEiRCI29L+msWTGZpbxrmIq4corffo=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Tue, 04 Nov 2025 19:15:35 GMT"
+          "Value": "Mon, 06 Apr 2026 12:29:39 GMT"
         },
         {
           "Name": "Cache-Control",
-          "Value": "no-cache"
+          "Value": "max-age=31536000, immutable"
         },
         {
           "Name": "Content-Encoding",
@@ -4346,18 +4346,26 @@
         },
         {
           "Name": "ETag",
-          "Value": "W/\"HjQFWDWDk/7fQ1FjdKrKgT7BNiMrs4Vlv9zNBksRPUY=\""
+          "Value": "W/\"p+XF11xUUBU7F7JUKM3RlpWyMLwZLSmF6O4R9hWe+jU=\""
         }
       ],
       "EndpointProperties": [
         {
+          "Name": "fingerprint",
+          "Value": "7wuleulkz1"
+        },
+        {
+          "Name": "label",
+          "Value": "js/Graph.js"
+        },
+        {
           "Name": "integrity",
-          "Value": "sha256-HjQFWDWDk/7fQ1FjdKrKgT7BNiMrs4Vlv9zNBksRPUY="
+          "Value": "sha256-p+XF11xUUBU7F7JUKM3RlpWyMLwZLSmF6O4R9hWe+jU="
         }
       ]
     },
     {
-      "Route": "js/Graph.js",
+      "Route": "js/Graph.7wuleulkz1.js",
       "AssetFile": "C:\\Users\\belov\\Desktop\\BellmanFordWebApp\\wwwroot\\js\\Graph.js",
       "Selectors": [],
       "ResponseHeaders": [
@@ -4367,7 +4375,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "9543"
+          "Value": "12347"
         },
         {
           "Name": "Content-Type",
@@ -4375,121 +4383,21 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"HjQFWDWDk/7fQ1FjdKrKgT7BNiMrs4Vlv9zNBksRPUY=\""
+          "Value": "\"p+XF11xUUBU7F7JUKM3RlpWyMLwZLSmF6O4R9hWe+jU=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Tue, 04 Nov 2025 19:15:35 GMT"
-        },
-        {
-          "Name": "Cache-Control",
-          "Value": "no-cache"
-        }
-      ],
-      "EndpointProperties": [
-        {
-          "Name": "integrity",
-          "Value": "sha256-HjQFWDWDk/7fQ1FjdKrKgT7BNiMrs4Vlv9zNBksRPUY="
-        }
-      ]
-    },
-    {
-      "Route": "js/Graph.js.gz",
-      "AssetFile": "C:\\Users\\belov\\Desktop\\BellmanFordWebApp\\obj\\Debug\\net9.0\\compressed\\lzij767fxb-qqaityki3j.gz",
-      "Selectors": [],
-      "ResponseHeaders": [
-        {
-          "Name": "Accept-Ranges",
-          "Value": "bytes"
-        },
-        {
-          "Name": "Content-Length",
-          "Value": "2826"
-        },
-        {
-          "Name": "Content-Type",
-          "Value": "text/javascript"
-        },
-        {
-          "Name": "ETag",
-          "Value": "\"P8QVvJYd62pGYiKBjc5pupPmT2/N7Dv/2ExYkitOSvc=\""
-        },
-        {
-          "Name": "Last-Modified",
-          "Value": "Tue, 04 Nov 2025 19:15:35 GMT"
-        },
-        {
-          "Name": "Cache-Control",
-          "Value": "no-cache"
-        },
-        {
-          "Name": "Content-Encoding",
-          "Value": "gzip"
-        },
-        {
-          "Name": "Vary",
-          "Value": "Content-Encoding"
-        }
-      ],
-      "EndpointProperties": [
-        {
-          "Name": "integrity",
-          "Value": "sha256-P8QVvJYd62pGYiKBjc5pupPmT2/N7Dv/2ExYkitOSvc="
-        }
-      ]
-    },
-    {
-      "Route": "js/Graph.qqaityki3j.js",
-      "AssetFile": "C:\\Users\\belov\\Desktop\\BellmanFordWebApp\\obj\\Debug\\net9.0\\compressed\\lzij767fxb-qqaityki3j.gz",
-      "Selectors": [
-        {
-          "Name": "Content-Encoding",
-          "Value": "gzip",
-          "Quality": "0.000353731871"
-        }
-      ],
-      "ResponseHeaders": [
-        {
-          "Name": "Accept-Ranges",
-          "Value": "bytes"
-        },
-        {
-          "Name": "Content-Length",
-          "Value": "2826"
-        },
-        {
-          "Name": "ETag",
-          "Value": "\"P8QVvJYd62pGYiKBjc5pupPmT2/N7Dv/2ExYkitOSvc=\""
-        },
-        {
-          "Name": "Last-Modified",
-          "Value": "Tue, 04 Nov 2025 19:15:35 GMT"
+          "Value": "Mon, 06 Apr 2026 12:29:39 GMT"
         },
         {
           "Name": "Cache-Control",
           "Value": "max-age=31536000, immutable"
-        },
-        {
-          "Name": "Content-Encoding",
-          "Value": "gzip"
-        },
-        {
-          "Name": "Vary",
-          "Value": "Content-Encoding"
-        },
-        {
-          "Name": "Content-Type",
-          "Value": "text/javascript"
-        },
-        {
-          "Name": "ETag",
-          "Value": "W/\"HjQFWDWDk/7fQ1FjdKrKgT7BNiMrs4Vlv9zNBksRPUY=\""
         }
       ],
       "EndpointProperties": [
         {
           "Name": "fingerprint",
-          "Value": "qqaityki3j"
+          "Value": "7wuleulkz1"
         },
         {
           "Name": "label",
@@ -4497,13 +4405,13 @@
         },
         {
           "Name": "integrity",
-          "Value": "sha256-HjQFWDWDk/7fQ1FjdKrKgT7BNiMrs4Vlv9zNBksRPUY="
+          "Value": "sha256-p+XF11xUUBU7F7JUKM3RlpWyMLwZLSmF6O4R9hWe+jU="
         }
       ]
     },
     {
-      "Route": "js/Graph.qqaityki3j.js",
-      "AssetFile": "C:\\Users\\belov\\Desktop\\BellmanFordWebApp\\wwwroot\\js\\Graph.js",
+      "Route": "js/Graph.7wuleulkz1.js.gz",
+      "AssetFile": "C:\\Users\\belov\\Desktop\\BellmanFordWebApp\\obj\\Debug\\net9.0\\compressed\\lzij767fxb-7wuleulkz1.gz",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -4512,7 +4420,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "9543"
+          "Value": "3856"
         },
         {
           "Name": "Content-Type",
@@ -4520,56 +4428,11 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"HjQFWDWDk/7fQ1FjdKrKgT7BNiMrs4Vlv9zNBksRPUY=\""
+          "Value": "\"oKDQjd5vcDEo9LEiRCI29L+msWTGZpbxrmIq4corffo=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Tue, 04 Nov 2025 19:15:35 GMT"
-        },
-        {
-          "Name": "Cache-Control",
-          "Value": "max-age=31536000, immutable"
-        }
-      ],
-      "EndpointProperties": [
-        {
-          "Name": "fingerprint",
-          "Value": "qqaityki3j"
-        },
-        {
-          "Name": "label",
-          "Value": "js/Graph.js"
-        },
-        {
-          "Name": "integrity",
-          "Value": "sha256-HjQFWDWDk/7fQ1FjdKrKgT7BNiMrs4Vlv9zNBksRPUY="
-        }
-      ]
-    },
-    {
-      "Route": "js/Graph.qqaityki3j.js.gz",
-      "AssetFile": "C:\\Users\\belov\\Desktop\\BellmanFordWebApp\\obj\\Debug\\net9.0\\compressed\\lzij767fxb-qqaityki3j.gz",
-      "Selectors": [],
-      "ResponseHeaders": [
-        {
-          "Name": "Accept-Ranges",
-          "Value": "bytes"
-        },
-        {
-          "Name": "Content-Length",
-          "Value": "2826"
-        },
-        {
-          "Name": "Content-Type",
-          "Value": "text/javascript"
-        },
-        {
-          "Name": "ETag",
-          "Value": "\"P8QVvJYd62pGYiKBjc5pupPmT2/N7Dv/2ExYkitOSvc=\""
-        },
-        {
-          "Name": "Last-Modified",
-          "Value": "Tue, 04 Nov 2025 19:15:35 GMT"
+          "Value": "Mon, 06 Apr 2026 12:29:39 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -4587,7 +4450,7 @@
       "EndpointProperties": [
         {
           "Name": "fingerprint",
-          "Value": "qqaityki3j"
+          "Value": "7wuleulkz1"
         },
         {
           "Name": "label",
@@ -4595,7 +4458,144 @@
         },
         {
           "Name": "integrity",
-          "Value": "sha256-P8QVvJYd62pGYiKBjc5pupPmT2/N7Dv/2ExYkitOSvc="
+          "Value": "sha256-oKDQjd5vcDEo9LEiRCI29L+msWTGZpbxrmIq4corffo="
+        }
+      ]
+    },
+    {
+      "Route": "js/Graph.js",
+      "AssetFile": "C:\\Users\\belov\\Desktop\\BellmanFordWebApp\\obj\\Debug\\net9.0\\compressed\\lzij767fxb-7wuleulkz1.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000259268862"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "3856"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"oKDQjd5vcDEo9LEiRCI29L+msWTGZpbxrmIq4corffo=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 06 Apr 2026 12:29:39 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"p+XF11xUUBU7F7JUKM3RlpWyMLwZLSmF6O4R9hWe+jU=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-p+XF11xUUBU7F7JUKM3RlpWyMLwZLSmF6O4R9hWe+jU="
+        }
+      ]
+    },
+    {
+      "Route": "js/Graph.js",
+      "AssetFile": "C:\\Users\\belov\\Desktop\\BellmanFordWebApp\\wwwroot\\js\\Graph.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "12347"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"p+XF11xUUBU7F7JUKM3RlpWyMLwZLSmF6O4R9hWe+jU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 06 Apr 2026 12:29:39 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-p+XF11xUUBU7F7JUKM3RlpWyMLwZLSmF6O4R9hWe+jU="
+        }
+      ]
+    },
+    {
+      "Route": "js/Graph.js.gz",
+      "AssetFile": "C:\\Users\\belov\\Desktop\\BellmanFordWebApp\\obj\\Debug\\net9.0\\compressed\\lzij767fxb-7wuleulkz1.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "3856"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"oKDQjd5vcDEo9LEiRCI29L+msWTGZpbxrmIq4corffo=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 06 Apr 2026 12:29:39 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-oKDQjd5vcDEo9LEiRCI29L+msWTGZpbxrmIq4corffo="
         }
       ]
     },
